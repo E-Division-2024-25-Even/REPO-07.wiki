@@ -36,3 +36,16 @@
 | 3          | **Actuation Mechanism** | Rack and pinion                  | Monoshock suspension                | Air Compression/Expansion         | Lead Screw                          |
 | 4          | **Energy Source**     | Battery                           | Solar Powered                        | Rechargeable Battery              | Battery                              |
 | 5          | **Frame Material**    | Aluminum                          | Steel                               | Carbon Fiber                      | Titanium                            |
+
+# Function Tree - Adaptive Suspension Control Bot
+
+| **Main System**                     | **Sub-Systems**         | **Functions**                     |
+|--------------------------------------|-------------------------|-----------------------------------|
+| **Adaptive Suspension Control Bot** | Sensory Unit            | Detect terrain conditions        |
+|                                      |                         | Measure Surface Roughness        |
+|                                      |                         | Detect Inclination/Declination   |
+|                                      |                         | Identify Speed Changes           |
+|                                      | Indicator System        | Sends data to operational system |
+|                                      | Operational System      | Pinion Adjustment                |
+|                                      |                         | Adjust Suspension Levels         |
+
