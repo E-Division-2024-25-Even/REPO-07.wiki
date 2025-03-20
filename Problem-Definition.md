@@ -2,7 +2,7 @@
 
 | #  | Questions | Answers | Objective | Function | Constraint |
 |----|-----------|---------|-----------|----------|------------|
-| 1  | What should be the width of the bot? | 3-4 feet |  |  | (+) |
+| 1  | What should be the width of the bot? | 2-3 feet |  |  | (+) |
 | 2  | How should it be? | Eco-friendly | (+) |  |  |
 | 3  | How should the bot respond to different terrains? | It should adjust suspension automatically |  | (+) |  |
 | 4  | Should the bot be water-resistant? | Yes, it should withstand rain and splashes |  | (+) |  |
