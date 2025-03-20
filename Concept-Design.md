@@ -24,4 +24,4 @@
 | 2          | **Input Sensors**    | Ultrasonic Sensors | Infrared Sensors | Infrared Sensors | Ultrasonic Sensors |
 | 3          | **Actuation Mechanism** | Rack and Pinion | Mono Suspension | Air compression/Expansion | Lead Screw |
 | 4          | **Energy Source**    | Battery | Solar Powered | Rechargeable Battery | Battery |
-| 5          | **Frame Material**   | Metal | Aluminum | Carbon Fiber | Composite Material |
+| 5          | **Frame Material**   | Aluminum | Steel | Carbon Fiber | Composite Material |
