@@ -1,4 +1,4 @@
-#  Activity 1
+#   Activity 1
 
 | Sl. no | Functions from User Perspective                        | Functions from Designer Perspective                                 |
 |--------|------------------------------------------------------|------------------------------------------------------------------|
@@ -13,3 +13,15 @@
 | 9      |                                                  | Use corrosion-resistant and high-durability materials           |
 | 10     |                                                  | Use modular and replaceable parts for easy maintenance          |
 | 11     |                                                  | Use actuators to control damping                                |
+
+
+# Morphological Chart
+# Activity - 3: Morphological Chart
+
+| Serial No. | Subfunctions       | Means 1 | Means 2 | Means 3 | Means 4 |
+|------------|--------------------|---------|---------|---------|---------|
+| 1          | **Shape of the bot** | Box shape with round edges | Rectangular shape with curved edges | Cylindrical shape | Cube shape |
+| 2          | **Input Sensors**    | Ultrasonic Sensors | Infrared Sensors | Infrared Sensors | Ultrasonic Sensors |
+| 3          | **Actuation Mechanism** | Rack and Pinion | Mono Suspension | Air compression/Expansion | Lead Screw |
+| 4          | **Energy Source**    | Battery | Solar Powered | Rechargeable Battery | Battery |
+| 5          | **Frame Material**   | Metal | Aluminum | Carbon Fiber | Composite Material |
