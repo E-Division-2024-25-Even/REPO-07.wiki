@@ -25,3 +25,14 @@
 | 3          | **Actuation Mechanism** | Rack and Pinion | Mono Suspension | Air compression/Expansion | Lead Screw |
 | 4          | **Energy Source**    | Battery | Solar Powered | Rechargeable Battery | Battery |
 | 5          | **Frame Material**   | Aluminum | Steel | Carbon Fiber | Composite Material |
+
+
+# CONCEPT DESIGN
+
+| Serial No. | Subfunctions         | Concept 1                          | Concept 2                            | Concept 3                          | Concept 4                            |
+|------------|----------------------|------------------------------------|--------------------------------------|------------------------------------|--------------------------------------|
+| 1          | **Shape of the bot**  | Box Shape with round edges        | Rectangular shape with curved edges | Box Shape with round edges        | Rectangular shape with curved edges |
+| 2          | **Input Sensors**     | Ultrasonic sensor                 | Infrared sensor                     | Infrared sensor                   | Ultrasonic sensor                   |
+| 3          | **Actuation Mechanism** | Rack and pinion                  | Monoshock suspension                | Air Compression/Expansion         | Lead Screw                          |
+| 4          | **Energy Source**     | Battery                           | Solar Powered                        | Rechargeable Battery              | Battery                              |
+| 5          | **Frame Material**    | Aluminum                          | Steel                               | Carbon Fiber                      | Titanium                            |
