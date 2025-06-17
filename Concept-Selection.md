@@ -30,13 +30,13 @@
 | *Design-1* |  | Compact suspension module placed under the seat. Simple mechanical setup. |
 ![WhatsApp Image 2025-03-20 at 12 35 17_4a40379d](https://github.com/user-attachments/assets/98c2e217-ebce-4946-b416-a2799a1e7176)
 
-| *Design-2* | ![Design-2](#) | Full-frame integration with labeled components like potentiometer, controller, and actuator. |
+| *Design-2* |  | Full-frame integration with labeled components like potentiometer, controller, and actuator. |
 ![WhatsApp Image 2025-03-20 at 12 35 18_d7fa0cea](https://github.com/user-attachments/assets/3545268b-dccd-4e04-a0f8-e47a87493528)
 
-| *Design-3* | ![Design-3](#) | Detailed design showing Adaptive Suspension Control unit, energy source, control unit, and sensors. |
+| *Design-3* | | Detailed design showing Adaptive Suspension Control unit, energy source, control unit, and sensors. |
 ![WhatsApp Image 2025-03-20 at 12 35 18_6ca1c424](https://github.com/user-attachments/assets/b1937a0b-6471-4402-9140-41eb6494fec0)
 
-| *Design-4* | ![Design-4](#) | Integrated front and rear adaptive suspension. More realistic and complex MTB-style setup.
+| *Design-4* |  | Integrated front and rear adaptive suspension. More realistic and complex MTB-style setup.
 ![Screenshot 2025-06-13 141916](https://github.com/user-attachments/assets/bdb79628-31d8-4275-aed8-67b3ee4e5985)
 
 
