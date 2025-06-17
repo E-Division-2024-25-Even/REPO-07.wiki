@@ -27,7 +27,7 @@
 
 | Design No. | Sketch | Key Features |
 |------------|--------|--------------|
-| *Design-1* | ![Design-1](#) | Compact suspension module placed under the seat. Simple mechanical setup. |
+| *Design-1* |  | Compact suspension module placed under the seat. Simple mechanical setup. |
 ![WhatsApp Image 2025-03-20 at 12 35 17_4a40379d](https://github.com/user-attachments/assets/98c2e217-ebce-4946-b416-a2799a1e7176)
 
 | *Design-2* | ![Design-2](#) | Full-frame integration with labeled components like potentiometer, controller, and actuator. |
