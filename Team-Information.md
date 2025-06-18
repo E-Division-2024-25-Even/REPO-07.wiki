@@ -7,4 +7,4 @@ TEAM -7
 | Ritesh B     | 566     | 01fe24bcs255   |
 | Shivkumar V  | 531     | 01fe24bcs188   |
 
-MENTOR:KARTHIK SIR
+MENTOR: KARTHIK SIR
