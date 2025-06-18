@@ -4,4 +4,6 @@
 
 
 CIRCUIT DIAGRAM
+![Screenshot 2025-06-18 220718](https://github.com/user-attachments/assets/e324df1c-365d-4efe-ab61-06db33a75178)
+
 
